@@ -1,0 +1,71 @@
+{
+ "summary": {
+  "events": [],
+  "clients": 20,
+  "duration_s": 15,
+  "acknowledged_transfers": 5165,
+  "transfers_in_db": 5165,
+  "distinct_keys_in_db": 5165,
+  "acked_but_missing_in_db": 0,
+  "gave_up_after_retries": 0,
+  "requests_needing_replay_that_then_succeeded": 1,
+  "total_money_start": 200000,
+  "total_money_end": 200000,
+  "negative_balances": 0,
+  "PASS_money_conserved": true,
+  "PASS_no_duplicates": true,
+  "PASS_no_lost_acked": true,
+  "PASS_no_negative": true
+ },
+ "timeline": {
+  "0": {
+   "ok": 360
+  },
+  "1": {
+   "ok": 369
+  },
+  "2": {
+   "ok": 365
+  },
+  "3": {
+   "ok": 369
+  },
+  "4": {
+   "ok": 377
+  },
+  "5": {
+   "ok": 370
+  },
+  "6": {
+   "ok": 360
+  },
+  "7": {
+   "ok": 364
+  },
+  "8": {
+   "ok": 318
+  },
+  "9": {
+   "ok": 292
+  },
+  "10": {
+   "ok": 293,
+   "http_503": 1
+  },
+  "11": {
+   "ok": 278
+  },
+  "12": {
+   "ok": 292
+  },
+  "13": {
+   "ok": 373
+  },
+  "14": {
+   "ok": 375
+  },
+  "15": {
+   "ok": 10
+  }
+ }
+}

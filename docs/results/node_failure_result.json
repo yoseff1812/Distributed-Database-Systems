@@ -1,0 +1,112 @@
+{
+ "summary": {
+  "events": [],
+  "clients": 20,
+  "duration_s": 30,
+  "acknowledged_transfers": 2846,
+  "transfers_in_db": 2846,
+  "distinct_keys_in_db": 2846,
+  "acked_but_missing_in_db": 0,
+  "gave_up_after_retries": 0,
+  "requests_needing_replay_that_then_succeeded": 0,
+  "total_money_start": 200000,
+  "total_money_end": 200000,
+  "negative_balances": 0,
+  "PASS_money_conserved": true,
+  "PASS_no_duplicates": true,
+  "PASS_no_lost_acked": true,
+  "PASS_no_negative": true
+ },
+ "timeline": {
+  "0": {
+   "ok": 20
+  },
+  "2": {
+   "ok": 123
+  },
+  "3": {
+   "ok": 143
+  },
+  "4": {
+   "ok": 127
+  },
+  "5": {
+   "ok": 106
+  },
+  "6": {
+   "ok": 133
+  },
+  "7": {
+   "ok": 116
+  },
+  "8": {
+   "ok": 119
+  },
+  "9": {
+   "ok": 139
+  },
+  "10": {
+   "ok": 119
+  },
+  "11": {
+   "ok": 112
+  },
+  "12": {
+   "ok": 139
+  },
+  "13": {
+   "ok": 114
+  },
+  "14": {
+   "ok": 123
+  },
+  "15": {
+   "ok": 125
+  },
+  "16": {
+   "ok": 109
+  },
+  "17": {
+   "ok": 96
+  },
+  "18": {
+   "ok": 113
+  },
+  "19": {
+   "ok": 116
+  },
+  "20": {
+   "ok": 119
+  },
+  "21": {
+   "ok": 126
+  },
+  "22": {
+   "ok": 90
+  },
+  "23": {
+   "ok": 102
+  },
+  "24": {
+   "ok": 83
+  },
+  "25": {
+   "ok": 45
+  },
+  "26": {
+   "ok": 25
+  },
+  "27": {
+   "ok": 24
+  },
+  "28": {
+   "ok": 20
+  },
+  "29": {
+   "ok": 16
+  },
+  "30": {
+   "ok": 4
+  }
+ }
+}

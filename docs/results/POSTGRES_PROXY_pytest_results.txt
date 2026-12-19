@@ -1,0 +1,49 @@
+tests/test_accounts.py::test_create_and_balance PASSED
+tests/test_accounts.py::test_customer_accounts_listing PASSED
+tests/test_accounts.py::test_account_for_missing_customer PASSED
+tests/test_accounts.py::test_missing_account_balance PASSED
+tests/test_accounts.py::test_bad_initial_balance
+tests/test_accounts.py::test_bad_initial_balance
+tests/test_accounts.py::test_bad_initial_balance
+tests/test_accounts.py::test_bad_initial_balance
+tests/test_accounts.py::test_bad_initial_balance
+tests/test_accounts.py::test_bad_currency PASSED
+tests/test_api.py::test_full_flow_over_http PASSED
+tests/test_concurrency.py::test_concurrent_transfers_conserve_money PASSED
+tests/test_concurrency.py::test_no_overdraft_under_contention PASSED
+tests/test_concurrency.py::test_concurrent_inserts_no_loss_no_duplicates PASSED
+tests/test_concurrency.py::test_retries_whole_transaction_on_40001 PASSED
+tests/test_concurrency.py::test_gives_up_after_max_retries PASSED
+tests/test_concurrency.py::test_unrelated_errors_are_not_retried PASSED
+tests/test_customers.py::test_create_and_get_customer PASSED
+tests/test_customers.py::test_duplicate_email_rejected PASSED
+tests/test_customers.py::test_validation
+tests/test_customers.py::test_validation
+tests/test_customers.py::test_validation
+tests/test_customers.py::test_create_is_replay_safe_with_same_id PASSED
+tests/test_customers.py::test_unknown_customer PASSED
+tests/test_database.py::test_negative_balance_blocked PASSED
+tests/test_database.py::test_fk_account_needs_customer PASSED
+tests/test_database.py::test_transfer_constraints PASSED
+tests/test_database.py::test_bad_currency_format_blocked PASSED
+tests/test_failover.py::test_reconnects_after_transient_connection_error PASSED
+tests/test_failover.py::test_pool_timeout_is_database_unavailable PASSED
+tests/test_failover.py::test_uncertain_write_reports_outcome_unknown_not_failure PASSED
+tests/test_failover.py::test_unknown_outcome_resolved_by_status_lookup PASSED
+tests/test_idempotency.py::test_first_then_identical_repeat PASSED
+tests/test_idempotency.py::test_same_key_different_payload_conflicts PASSED
+tests/test_idempotency.py::test_concurrent_duplicates_apply_once PASSED
+tests/test_idempotency.py::test_client_timeout_after_successful_commit PASSED
+tests/test_transfers.py::test_successful_transfer PASSED
+tests/test_transfers.py::test_insufficient_funds_changes_nothing PASSED
+tests/test_transfers.py::test_failed_key_can_be_reused_after_funding PASSED
+tests/test_transfers.py::test_unknown_accounts PASSED
+tests/test_transfers.py::test_invalid_amounts
+tests/test_transfers.py::test_invalid_amounts
+tests/test_transfers.py::test_invalid_amounts
+tests/test_transfers.py::test_invalid_amounts
+tests/test_transfers.py::test_invalid_amounts
+tests/test_transfers.py::test_same_account PASSED
+tests/test_transfers.py::test_currency_mismatch PASSED
+tests/test_transfers.py::test_history_and_status PASSED
+(run 2026-12-18 on PostgreSQL 16 with SERIALIZABLE, NOT CockroachDB)

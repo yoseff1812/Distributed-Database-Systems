@@ -1,0 +1,124 @@
+{
+ "summary": {
+  "events": [],
+  "clients": 20,
+  "duration_s": 30,
+  "acknowledged_transfers": 10403,
+  "transfers_in_db": 10403,
+  "distinct_keys_in_db": 10403,
+  "acked_but_missing_in_db": 0,
+  "gave_up_after_retries": 0,
+  "requests_needing_replay_that_then_succeeded": 10,
+  "total_money_start": 200000,
+  "total_money_end": 200000,
+  "negative_balances": 0,
+  "PASS_money_conserved": true,
+  "PASS_no_duplicates": true,
+  "PASS_no_lost_acked": true,
+  "PASS_no_negative": true
+ },
+ "timeline": {
+  "0": {
+   "ok": 315
+  },
+  "1": {
+   "ok": 323,
+   "http_503": 1
+  },
+  "2": {
+   "ok": 295
+  },
+  "3": {
+   "ok": 351
+  },
+  "4": {
+   "ok": 381
+  },
+  "5": {
+   "ok": 384
+  },
+  "6": {
+   "ok": 377,
+   "http_503": 1
+  },
+  "7": {
+   "ok": 373
+  },
+  "8": {
+   "ok": 363
+  },
+  "9": {
+   "ok": 305
+  },
+  "10": {
+   "ok": 19,
+   "http_503": 2
+  },
+  "11": {
+   "ok": 326
+  },
+  "12": {
+   "ok": 375
+  },
+  "13": {
+   "ok": 374
+  },
+  "14": {
+   "ok": 365
+  },
+  "15": {
+   "ok": 353,
+   "http_503": 1
+  },
+  "16": {
+   "ok": 360,
+   "http_503": 1
+  },
+  "17": {
+   "ok": 367,
+   "http_503": 1
+  },
+  "18": {
+   "ok": 375
+  },
+  "19": {
+   "ok": 374
+  },
+  "20": {
+   "ok": 348,
+   "http_503": 1
+  },
+  "21": {
+   "ok": 364
+  },
+  "22": {
+   "ok": 376,
+   "http_503": 1
+  },
+  "23": {
+   "ok": 376,
+   "http_503": 1
+  },
+  "24": {
+   "ok": 381
+  },
+  "25": {
+   "ok": 363
+  },
+  "26": {
+   "ok": 348
+  },
+  "27": {
+   "ok": 363
+  },
+  "28": {
+   "ok": 355
+  },
+  "29": {
+   "ok": 363
+  },
+  "30": {
+   "ok": 11
+  }
+ }
+}

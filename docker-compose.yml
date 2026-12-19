@@ -1,0 +1,55 @@
+# LOCAL DEVELOPMENT ONLY: CockroachDB runs with --insecure (no TLS, no passwords).
+# Never use this configuration for real money or a production system.
+x-roach: &roach
+  image: cockroachdb/cockroach:v23.1.30
+  healthcheck:
+    # Healthy once the node answers SQL (this only succeeds AFTER the cluster is initialised).
+    test: ["CMD", "/cockroach/cockroach", "sql", "--insecure", "--host=localhost:26257", "-e", "SELECT 1"]
+    interval: 5s
+    timeout: 5s
+    retries: 12
+    start_period: 10s
+  restart: unless-stopped
+
+services:
+  roach1:
+    <<: *roach
+    hostname: roach1
+    command: start --insecure --join=roach1,roach2,roach3 --advertise-addr=roach1 --http-addr=roach1:8080
+    ports: ["8080:8080"]            # DB Console for node 1
+    volumes: ["roach1-data:/cockroach/cockroach-data"]
+  roach2:
+    <<: *roach
+    hostname: roach2
+    command: start --insecure --join=roach1,roach2,roach3 --advertise-addr=roach2 --http-addr=roach2:8080
+    ports: ["8081:8080"]
+    volumes: ["roach2-data:/cockroach/cockroach-data"]
+  roach3:
+    <<: *roach
+    hostname: roach3
+    command: start --insecure --join=roach1,roach2,roach3 --advertise-addr=roach3 --http-addr=roach3:8080
+    ports: ["8082:8080"]
+    volumes: ["roach3-data:/cockroach/cockroach-data"]
+
+  # One-shot job: `cockroach init` (once), create databases, apply schema + seed.
+  # Safe to re-run: it detects "already initialized" and the SQL files are idempotent.
+  init:
+    image: cockroachdb/cockroach:v23.1.30
+    depends_on: [roach1, roach2, roach3]
+    entrypoint: ["/bin/bash", "/scripts/init-cluster.sh"]
+    volumes: ["./scripts:/scripts:ro", "./db:/db:ro"]
+    restart: "no"
+
+  haproxy:
+    image: haproxy:2.8
+    depends_on:
+      init:
+        condition: service_completed_successfully     # no traffic until the cluster is ready
+    ports: ["26257:26257", "8404:8404"]               # SQL via HAProxy, HAProxy stats page
+    volumes: ["./haproxy.cfg:/usr/local/etc/haproxy/haproxy.cfg:ro"]
+    restart: unless-stopped
+
+volumes:
+  roach1-data:
+  roach2-data:
+  roach3-data:
